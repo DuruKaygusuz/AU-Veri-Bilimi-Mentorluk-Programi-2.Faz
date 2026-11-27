@@ -83,4 +83,4 @@ Bunların dışında iletişim takım gruplarında (WhatsApp/Discord) ve PR yoru
   - `Alt_Mentor_El_Kitabi.md`: Alt mentorların sorumlulukları, code review rehberi.
   - `Github_Takim_Kullanimi.md`: Fork, PR açma ve PR inceleme adımları.
 - `01_Takimlar/`: Her takımın klasörü. Yapı: `Takim_XX_MentorAdi/MentiAdi/modulX/haftaX/`
-- `Takip_Sistemi/`: Takip Excel'ini üreten script, yerel Excel dosyası ve [Canlı Google Sheets Takip Tablosu](https://docs.google.com/spreadsheets/d/1F3KPS0Rb9KHA1f6yniS3lq6TCSWQpe-p/edit?usp=sharing&ouid=116002235258411028119&rtpof=true&sd=true).
+- `Takip_Sistemi/`: Yerel Excel şablonu ve [Canlı Google Sheets Takip Tablosu](https://docs.google.com/spreadsheets/d/1F3KPS0Rb9KHA1f6yniS3lq6TCSWQpe-p/edit?usp=sharing&ouid=116002235258411028119&rtpof=true&sd=true).
