@@ -16,6 +16,12 @@ Mentiler haftalık ödev teslim durumlarını, alt mentor onaylarını ve Modül
 
 👉 **[Canlı Mentorluk Takip Tablosu (Google Sheets)](https://docs.google.com/spreadsheets/d/1F3KPS0Rb9KHA1f6yniS3lq6TCSWQpe-p/edit?usp=sharing&ouid=116002235258411028119&rtpof=true&sd=true)**
 
+## 🎥 Program Tanıtım ve Açılış Toplantısı Kaydı
+
+Toplantıya katılamayan veya program işleyişini, müfredatı ve GitHub sürecini tekrar izlemek isteyen mentiler aşağıdaki bağlantıdan toplantı kaydına ulaşabilir:
+
+👉 **[Program Tanıtım Toplantısı Kaydı (Google Drive)](https://drive.google.com/file/d/1twWpUGhkPNQD_QN_Hiin3xlejxjQiVCM/view?usp=sharing)**
+
 ## Sistem Nasıl İşliyor? (Birbirini Besleyen Model)
 
 ```
