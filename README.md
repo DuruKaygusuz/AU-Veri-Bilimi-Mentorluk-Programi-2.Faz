@@ -44,7 +44,7 @@ Programı tamamlayan mentiler, **bir sonraki dönem alt mentor** olma ve **proje
 | **Takım 2** | Bilgehan | Serra Seçkin, Ebru Alptekin, Azra Abak, Kıvanç Çelik |
 | **Takım 3** | Ali Kemal | Hamza Demir, Nazif Kılıç, Mustafa Zahid Beşibirlik, Asım Efe Dağ |
 | **Takım 4** | Demirhan | Yiğit Alperen Bekiroğlu, Nevin Selin Alpay, Ceylin İşler |
-| **Takım 5** | Yasin (Baş Mentor) | Batuhan Dursun, Recep Pişgin, Duru Kaygusuz |
+| **Takım 5** | Yasin (Baş Mentor) | Batuhan Dursun, Recep Pişgin, Duru Kaygusuz, Azra Mercan |
 
 ## Program Akışı
 
